@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 6,
-  "latestVersionName": "0.3.3",
+  "latestVersionCode": 7,
+  "latestVersionName": "0.3.4",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "title": "发现新版本 0.3.3（夜幕）",
-  "changelog": "1. 应用正式更名为「夜幕」\n2. 修复设置中开启「允许插件访问本地网络」崩溃的问题\n3. 插件中心支持拖动调整片源顺序并自动保存，排前面的片源优先展示\n4. 首页与搜索页隐藏连接失败片源（保留发现页展示）",
-  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.3/yemu-0.3.3.apk",
-  "sha256": "1d86f3bf50fe496953eda9a5176de60797ec45b28c81899dcb4c2864f0626969"
+  "title": "发现新版本 0.3.4（夜幕）",
+  "changelog": "1. 发现页新增片源有效性实时状态点、仅看可用过滤及左右滑动切源动画\n2. 首页、发现、搜索全站自动将有效片源前置、失效片源后置\n3. 详情页支持类似抖音的上下滑动切换上下部视频，顶部返回键与序号标签固定悬浮\n4. 优化搜索/首页加载并发、连接超时与 HLS 起播缓冲速度",
+  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.4/yemu-0.3.4.apk",
+  "sha256": "c65f946e81e590ac401993dbae046c7634c62b13cf26d9e5655deeac24134d85"
 }
