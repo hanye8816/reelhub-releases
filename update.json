@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 5,
-  "latestVersionName": "0.3.2",
+  "latestVersionCode": 6,
+  "latestVersionName": "0.3.3",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "title": "发现新版本 0.3.2",
-  "changelog": "1. 优化首页顶部轮播，固定播放按钮与指示点并增加文案切换动画\n2. 首页与搜索页隐藏连接失败片源（保留发现页展示）\n3. 接入远程自动更新配置",
-  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.2/reelhub-0.3.2.apk",
-  "sha256": "b6dabb7d3b30358b9db921b3e87cc3e86662b21413302d80913fc683f6b0959a"
+  "title": "发现新版本 0.3.3（夜幕）",
+  "changelog": "1. 应用正式更名为「夜幕」\n2. 修复设置中开启「允许插件访问本地网络」崩溃的问题\n3. 插件中心支持拖动调整片源顺序并自动保存，排前面的片源优先展示\n4. 首页与搜索页隐藏连接失败片源（保留发现页展示）",
+  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.3/yemu-0.3.3.apk",
+  "sha256": "1d86f3bf50fe496953eda9a5176de60797ec45b28c81899dcb4c2864f0626969"
 }
