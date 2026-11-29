@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 7,
-  "latestVersionName": "0.3.4",
-  "minSupportedVersionCode": 1,
-  "forceUpdate": false,
-  "title": "发现新版本 0.3.4（夜幕）",
-  "changelog": "1. 发现页新增片源有效性实时状态点、仅看可用过滤及左右滑动切源动画\n2. 首页、发现、搜索全站自动将有效片源前置、失效片源后置\n3. 详情页支持类似抖音的上下滑动切换上下部视频，顶部返回键与序号标签固定悬浮\n4. 优化搜索/首页加载并发、连接超时与 HLS 起播缓冲速度\n5. 更新源切换至 Gitee 并支持国内多镜像自动兜底",
-  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.4/yemu-0.3.4.apk",
-  "sha256": "9abcf470a9196e54e2ea68719d94d69f6be00e322fc06ddc279618fc8f6cb8df"
+  "latestVersionCode": 14,
+  "latestVersionName": "0.3.11",
+  "minSupportedVersionCode": 14,
+  "forceUpdate": true,
+  "title": "发现新版本 v0.3.11",
+  "changelog": "1. 播放器极致升级：新增声音增强、睡眠定时、多音轨选择、画面镜像、单集循环/播完暂停、倍速跨集记忆、媒体诊断HUD及外部播放器/投屏\n2. 防断档观影：播放报错页直达一键换源，新增失败自动无缝换源，拔耳机/来电自动暂停\n3. 片源体系升级：支持基础稳定源与扩展片源分层、基础片源自动更新、一键全源测速、按速度自动排优与停用失效源\n4. 追剧与选片体验：首页新增「今天看什么·随心一抽」盲盒，片库新增收藏追更红点与观看历史管理，搜索支持按片源过滤\n5. 稳定性与强制更新：接入崩溃监控与活跃统计，请升级至最新版以继续使用",
+  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.11/yemu-0.3.11.apk",
+  "sha256": "8709d967e6b462ca94b7a538ccc136f9efd0fa50de7a409c6d9c62f21c7cf749"
 }
