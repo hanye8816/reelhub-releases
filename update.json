@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 18,
-  "latestVersionName": "0.3.15",
-  "minSupportedVersionCode": 18,
+  "latestVersionCode": 19,
+  "latestVersionName": "0.3.16",
+  "minSupportedVersionCode": 19,
   "forceUpdate": true,
-  "title": "发现新版本 v0.3.15",
-  "changelog": "1. 插件访问本地网络默认开启，可在「片库 → 设置」关闭。升级会保留已手动设置的选项。\n2. 已配置「HY 个人片源库」的手机，重装播放器后首次打开可自动恢复个人片源。也可以在插件中心导入自己的备份。",
-  "downloadUrl": "https://gitee.com/hanye8816/yemu-releases/releases/download/v0.3.15/yemu-0.3.15.apk",
-  "sha256": "9eb815e0d7cf4b19e0c2ae894dfb7ae6bb6debeebb590092cf192dd80cce4466"
+  "title": "发现新版本 v0.3.16",
+  "changelog": "1. 内置加密基础片源包，新装用户首次打开即可自动加载全部基础片源，断网也能正常使用。\n2. 新增线上片源按版本号增量同步，后续片源更新无需重装客户端。\n3. 升级内置播放器与更新校验。",
+  "downloadUrl": "https://gitee.com/hanye8816/yemu-releases/releases/download/v0.3.16/yemu-0.3.16.apk",
+  "sha256": "4ecaabd254df802f88279513d28ab1b7dcfa0f6b3da184487f788cdd751e8d4f"
 }
