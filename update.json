@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 14,
-  "latestVersionName": "0.3.11",
-  "minSupportedVersionCode": 14,
+  "latestVersionCode": 18,
+  "latestVersionName": "0.3.15",
+  "minSupportedVersionCode": 18,
   "forceUpdate": true,
-  "title": "发现新版本 v0.3.11",
-  "changelog": "1. 播放器极致升级：新增声音增强、睡眠定时、多音轨选择、画面镜像、单集循环/播完暂停、倍速跨集记忆、媒体诊断HUD及外部播放器/投屏\n2. 防断档观影：播放报错页直达一键换源，新增失败自动无缝换源，拔耳机/来电自动暂停\n3. 片源体系升级：支持基础稳定源与扩展片源分层、基础片源自动更新、一键全源测速、按速度自动排优与停用失效源\n4. 追剧与选片体验：首页新增「今天看什么·随心一抽」盲盒，片库新增收藏追更红点与观看历史管理，搜索支持按片源过滤\n5. 稳定性与强制更新：接入崩溃监控与活跃统计，请升级至最新版以继续使用",
-  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.11/yemu-0.3.11.apk",
-  "sha256": "8709d967e6b462ca94b7a538ccc136f9efd0fa50de7a409c6d9c62f21c7cf749"
+  "title": "发现新版本 v0.3.15",
+  "changelog": "1. 插件访问本地网络默认开启，可在「片库 → 设置」关闭。升级会保留已手动设置的选项。\n2. 已配置「HY 个人片源库」的手机，重装播放器后首次打开可自动恢复个人片源。也可以在插件中心导入自己的备份。",
+  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.15/yemu-0.3.15.apk",
+  "sha256": "9eb815e0d7cf4b19e0c2ae894dfb7ae6bb6debeebb590092cf192dd80cce4466"
 }
