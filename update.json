@@ -5,6 +5,6 @@
   "forceUpdate": true,
   "title": "发现新版本 v0.3.15",
   "changelog": "1. 插件访问本地网络默认开启，可在「片库 → 设置」关闭。升级会保留已手动设置的选项。\n2. 已配置「HY 个人片源库」的手机，重装播放器后首次打开可自动恢复个人片源。也可以在插件中心导入自己的备份。",
-  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.15/yemu-0.3.15.apk",
+  "downloadUrl": "https://gitee.com/hanye8816/yemu-releases/releases/download/v0.3.15/yemu-0.3.15.apk",
   "sha256": "9eb815e0d7cf4b19e0c2ae894dfb7ae6bb6debeebb590092cf192dd80cce4466"
 }
