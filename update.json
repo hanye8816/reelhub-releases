@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 20,
-  "latestVersionName": "0.3.17",
+  "latestVersionCode": 21,
+  "latestVersionName": "0.3.18",
   "minSupportedVersionCode": 19,
   "forceUpdate": false,
-  "title": "发现新版本 v0.3.17",
-  "changelog": "1. 新增 DLNA 局域网投屏与遥控（支持防盗链/加密流本地中转代理、设备记忆与手动添加地址、直播投屏及通知栏联动）。\n2. 新增一键小窗播放（PiP）、视频帧截图、后台听剧模式、A-B 片段循环、双指捏合缩放与外挂本地字幕记忆。\n3. 新增片库 WebDAV 局域网盘挂载与断点续播。",
-  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.17/yemu-0.3.17.apk",
-  "sha256": "fc44bb23ec8dc6b310bda71b1f59ba1df8742a7ed7386087a524d275d3cb3410"
+  "title": "发现新版本 v0.3.18",
+  "changelog": "1. 优化首页与发现页栏目「更多」交互：从所选栏目平滑展开三列视频网格页，自动续页去重且无切屏跳跃感。\n2. 优化展开页底部加载状态栏固定高度防微抖，并将首页片源底部按钮文案调整为「加载更多栏目」。",
+  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.18/yemu-0.3.18.apk",
+  "sha256": "56752c0173bf0215744464516a701211e225ecdea46a0fb38dbd485a7e92caeb"
 }
