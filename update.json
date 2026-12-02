@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 19,
-  "latestVersionName": "0.3.16",
+  "latestVersionCode": 20,
+  "latestVersionName": "0.3.17",
   "minSupportedVersionCode": 19,
-  "forceUpdate": true,
-  "title": "发现新版本 v0.3.16",
-  "changelog": "1. 内置加密基础片源包，新装用户首次打开即可自动加载全部基础片源，断网也能正常使用。\n2. 新增线上片源按版本号增量同步，后续片源更新无需重装客户端。\n3. 升级内置播放器与更新校验。",
-  "downloadUrl": "https://gitee.com/hanye8816/yemu-releases/releases/download/v0.3.16/yemu-0.3.16.apk",
-  "sha256": "4ecaabd254df802f88279513d28ab1b7dcfa0f6b3da184487f788cdd751e8d4f"
+  "forceUpdate": false,
+  "title": "发现新版本 v0.3.17",
+  "changelog": "1. 新增 DLNA 局域网投屏与遥控（支持防盗链/加密流本地中转代理、设备记忆与手动添加地址、直播投屏及通知栏联动）。\n2. 新增一键小窗播放（PiP）、视频帧截图、后台听剧模式、A-B 片段循环、双指捏合缩放与外挂本地字幕记忆。\n3. 新增片库 WebDAV 局域网盘挂载与断点续播。",
+  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.17/yemu-0.3.17.apk",
+  "sha256": "fc44bb23ec8dc6b310bda71b1f59ba1df8742a7ed7386087a524d275d3cb3410"
 }
