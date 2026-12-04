@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 21,
-  "latestVersionName": "0.3.18",
+  "latestVersionCode": 22,
+  "latestVersionName": "0.3.19",
   "minSupportedVersionCode": 19,
   "forceUpdate": false,
-  "title": "发现新版本 v0.3.18",
-  "changelog": "1. 优化首页与发现页栏目「更多」交互：从所选栏目平滑展开三列视频网格页，自动续页去重且无切屏跳跃感。\n2. 优化展开页底部加载状态栏固定高度防微抖，并将首页片源底部按钮文案调整为「加载更多栏目」。",
-  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.18/yemu-0.3.18.apk",
-  "sha256": "56752c0173bf0215744464516a701211e225ecdea46a0fb38dbd485a7e92caeb"
+  "title": "发现新版本 v0.3.19",
+  "changelog": "1. 优化发现页片源体验：「仅看可用」筛选支持持久化记忆，切换片源更稳定，仅支持首页栏目的片源切入时可自动恢复加载。\n2. 优化片源加载与播放体验：支持 HTTP/2 并提升并发抓取与超时容错；调整详情页播放画幅与滑动视差动效，优化离线缓存播放器音频焦点与提示。\n3. 增强插件引擎与更新弹窗：补齐 hg.http.get/post 便捷接口与网络异常细分提示，强化敏感凭据日志脱敏，升级应用内更新进度动效。",
+  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.19/yemu-0.3.19.apk",
+  "sha256": "c79b67d484d27aa8e193293327b9c6e3a3d109515e4eae38acf20f308b3b91a8"
 }
