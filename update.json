@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 22,
-  "latestVersionName": "0.3.19",
+  "latestVersionCode": 23,
+  "latestVersionName": "0.3.20",
   "minSupportedVersionCode": 19,
   "forceUpdate": false,
-  "title": "发现新版本 v0.3.19",
-  "changelog": "1. 优化发现页片源体验：「仅看可用」筛选支持持久化记忆，切换片源更稳定，仅支持首页栏目的片源切入时可自动恢复加载。\n2. 优化片源加载与播放体验：支持 HTTP/2 并提升并发抓取与超时容错；调整详情页播放画幅与滑动视差动效，优化离线缓存播放器音频焦点与提示。\n3. 增强插件引擎与更新弹窗：补齐 hg.http.get/post 便捷接口与网络异常细分提示，强化敏感凭据日志脱敏，升级应用内更新进度动效。",
-  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.19/yemu-0.3.19.apk",
-  "sha256": "c79b67d484d27aa8e193293327b9c6e3a3d109515e4eae38acf20f308b3b91a8"
+  "title": "发现新版本 v0.3.20",
+  "changelog": "1. 修复午夜影厅开关逻辑：重新打开午夜影厅或同步远程片源包时自动启用已收录的夜间片源，统一识别 mature / mature_flag / nsfw 标记。\n2. 发现页与插件中心新增「午夜」一键筛选入口：开启午夜影厅后可直达查看与管理全部夜间片源，不再被排序埋没或静默隐藏。\n3. 同步推出 v11 远程片源包：新增红牛影视、光速影视、无尽影视 3 个海量直连影视源，以及 155午夜影院、搜影午夜等国内直连午夜片源。",
+  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.20/yemu-0.3.20.apk",
+  "sha256": "f06550edc2cb66f636394f35d7e5c9fd6493a83f1822c042bea96fed1a2962bb"
 }
