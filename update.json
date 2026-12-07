@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 24,
-  "latestVersionName": "0.3.21",
+  "latestVersionCode": 25,
+  "latestVersionName": "0.3.22",
   "minSupportedVersionCode": 19,
   "forceUpdate": false,
-  "title": "发现新版本 v0.3.21",
-  "changelog": "1. 优化直播页体验：移除前三个跳转网页观看的官方入口（央视/省级卫视/地方频道），只保留应用内置播放器直接播放的直播源。\n2. 默认优先展示「国内电视直播」与「国际精选直播」，点击频道即可直接在 App 内流畅播放。",
-  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.21/yemu-0.3.21.apk",
-  "sha256": "126028338e46f995709e1896ed150d50c6a72b74f252ef34bc32a1ef7083a965"
+  "title": "发现新版本 v0.3.22",
+  "changelog": "1. 修复部分新片源封面图被域名策略拦截导致无法加载的问题，同步推送 v13 片源包。\n2. 加固封面图片加载器对跨图床 CDN、HTTP/1.1 兼容及防盗链的容错重试能力。",
+  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.22/yemu-0.3.22.apk",
+  "sha256": "b40fdc3f952377edb9b4b2e97296e77f0a34d8301fceb7f622e8455dea53ac97"
 }
