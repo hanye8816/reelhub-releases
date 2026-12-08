@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 26,
-  "latestVersionName": "0.3.23",
+  "latestVersionCode": 27,
+  "latestVersionName": "0.3.24",
   "minSupportedVersionCode": 19,
   "forceUpdate": false,
-  "title": "发现新版本 v0.3.23",
-  "changelog": "1. 优化部分系统环境下的冷启动兼容性与运行稳定性。\n2. 修复若干启动阶段边界异常。",
-  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.23/yemu-0.3.23.apk",
-  "sha256": "eb3fab2bbc67f11b2fdd0f2d83f7694777de2ca040c23a0483bb9071cbda252d"
+  "title": "发现新版本 v0.3.24",
+  "changelog": "1. 新增沉浸式上下滑刷片模式，支持多条预加载、半屏选集连播与异常自动切换。\n2. 新增启动默认进入刷片与移动网络起播控制选项。\n3. 优化多种流媒体容器格式自动识别与回退兼容性，提升播放稳定性。",
+  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.24/yemu-0.3.24.apk",
+  "sha256": "20f4bab94d512059c841783c09ebfa836ed5d6896151837620c59068720207ce"
 }
