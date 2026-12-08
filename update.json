@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 27,
-  "latestVersionName": "0.3.24",
+  "latestVersionCode": 28,
+  "latestVersionName": "0.3.25",
   "minSupportedVersionCode": 19,
   "forceUpdate": false,
-  "title": "发现新版本 v0.3.24",
-  "changelog": "1. 新增沉浸式上下滑刷片模式，支持多条预加载、半屏选集连播与异常自动切换。\n2. 新增启动默认进入刷片与移动网络起播控制选项。\n3. 优化多种流媒体容器格式自动识别与回退兼容性，提升播放稳定性。",
-  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.24/yemu-0.3.24.apk",
-  "sha256": "20f4bab94d512059c841783c09ebfa836ed5d6896151837620c59068720207ce"
+  "title": "发现新版本 v0.3.25",
+  "changelog": "1. 全面升级界面视觉与黑金毛玻璃交互体系，覆盖按钮、开关、输入框、弹窗与底部面板。\n2. 优化顶部导航与片库/搜索操作区控件尺寸及间距，新增首页下滑实时磨砂顶栏过渡。\n3. 优化多处页面细节与交互稳定性。",
+  "sha256": "6508c8757e5e527b62a73f1b2264700d2f7469339aa48e9a47a9fb2f7edfb6c3",
+  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.25/yemu-0.3.25.apk"
 }
