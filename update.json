@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 28,
-  "latestVersionName": "0.3.25",
+  "latestVersionCode": 29,
+  "latestVersionName": "0.3.26",
   "minSupportedVersionCode": 19,
   "forceUpdate": false,
-  "title": "发现新版本 v0.3.25",
-  "changelog": "1. 全面升级界面视觉与黑金毛玻璃交互体系，覆盖按钮、开关、输入框、弹窗与底部面板。\n2. 优化顶部导航与片库/搜索操作区控件尺寸及间距，新增首页下滑实时磨砂顶栏过渡。\n3. 优化多处页面细节与交互稳定性。",
-  "sha256": "6508c8757e5e527b62a73f1b2264700d2f7469339aa48e9a47a9fb2f7edfb6c3",
-  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.25/yemu-0.3.25.apk"
+  "title": "发现新版本 v0.3.26",
+  "changelog": "1. 新增平板与宽屏自适应布局支持，优化多列海报网格、横屏双栏详情与播放视口比例。\n2. 优化播放器画面边界与直播页面切换时的自动停播逻辑，新增副屏协作切换支持。\n3. 精细化全站黑金毛玻璃控件尺寸、边线质感与图文间距，提升整体交互稳定性。",
+  "sha256": "b25f5732cfce02e692137d24a1ab73e4a7c1c022a0e5bdcc10eeaa37ac969279",
+  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.26/yemu-0.3.26.apk"
 }
