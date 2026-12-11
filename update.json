@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 29,
-  "latestVersionName": "0.3.26",
+  "latestVersionCode": 30,
+  "latestVersionName": "0.3.27",
   "minSupportedVersionCode": 19,
   "forceUpdate": false,
-  "title": "发现新版本 v0.3.26",
-  "changelog": "1. 新增平板与宽屏自适应布局支持，优化多列海报网格、横屏双栏详情与播放视口比例。\n2. 优化播放器画面边界与直播页面切换时的自动停播逻辑，新增副屏协作切换支持。\n3. 精细化全站黑金毛玻璃控件尺寸、边线质感与图文间距，提升整体交互稳定性。",
-  "sha256": "b25f5732cfce02e692137d24a1ab73e4a7c1c022a0e5bdcc10eeaa37ac969279",
-  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.26/yemu-0.3.26.apk"
+  "title": "发现新版本 v0.3.27",
+  "changelog": "1. 修复应用内更新弹窗下载进度条不更新及流式下载无反馈的问题。\n2. 优化封面图床 HTTP/2 多路复用、内存缓存与 DNS 解析缓存，提升封面加载速度。\n3. 优化播放器起播缓冲阈值与预加载策略，缩短首帧等待并提升切换流畅度。",
+  "sha256": "3d6d70748ff73ec868f715f3e184d82d12b2a42b15063e035d77c296765668f5",
+  "downloadUrl": "https://github.com/hanye8816/reelhub-releases/releases/download/v0.3.27/yemu-0.3.27.apk"
 }
